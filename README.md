@@ -110,21 +110,6 @@ only environment variables. Each variable maps to one setting:
 *Keys and descriptions are taken from the `spyserver.config` file that ships with SpyServer,
 except for `hfp_preamp`.*
 
-### Other settings
-
-To set a key that isn't in the table, put one or more `key = value` lines in
-`EXTRA_CONFIG`. They're appended to the end of the generated config as-is:
-
-```yaml
-environment:
-  EXTRA_CONFIG: |
-    some_key = 1
-    another_key = foo
-```
-
-Don't use `EXTRA_CONFIG` for a key that has its own variable. The key would appear twice,
-and it isn't documented which line SpyServer uses.
-
 ## Credits
 
 The `entrypoint.sh` configuration script was inspired by
